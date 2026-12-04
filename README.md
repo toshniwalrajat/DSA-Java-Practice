@@ -1,0 +1,103 @@
+# 🚀 DSA Java Practice
+
+Welcome to my **Data Structures and Algorithms (DSA) Practice Repository**!
+
+This repository contains my solutions to Data Structures and Algorithms problems from **LeetCode and GeeksforGeeks**, implemented using **Java**.
+
+My goal is to improve problem-solving skills, strengthen logic building, understand different DSA patterns, and prepare for technical interviews and software development placements.
+
+## 🎯 Objectives
+
+- Practice DSA problems regularly using Java.
+- Improve logical thinking and problem-solving skills.
+- Understand different approaches to solving problems.
+- Learn time and space complexity analysis.
+- Prepare for Java Developer and Software Engineer interviews.
+- Build a strong foundation in Data Structures and Algorithms.
+
+## 🛠️ Technologies Used
+
+- **Programming Language:** Java
+- **Practice Platforms:** LeetCode, GeeksforGeeks
+- **Version Control:** Git and GitHub
+
+## 📂 Repository Structure
+
+```text
+DSA-Java-Practice/
+│
+├── Arrays/
+├── Strings/
+├── Hashing/
+├── Two-Pointers/
+├── Sliding-Window/
+├── Sorting/
+├── Searching/
+├── LinkedList/
+├── Stack-Queue/
+├── Recursion/
+├── Trees/
+├── Graphs/
+│
+└── README.md
+```
+
+Each folder contains Java solutions organized by DSA topic.
+
+## 📚 Problems Solved
+
+| No. | Problem Name | Topic | Difficulty | Solution |
+|---|---|---|---|---|
+| 1929 | Concatenation of Array | Arrays | Easy | [View Solution](Arrays/1929-Concatenation-of-Array.java) |
+
+## 📖 Topics Covered
+
+| Topic | Status |
+|---|---|
+| Arrays | In Progress |
+| Strings | In Progress |
+| Hashing | In Progress |
+| Two Pointers | Upcoming |
+| Sliding Window | Upcoming |
+| Sorting | Upcoming |
+| Searching | Upcoming |
+| Linked List | Upcoming |
+| Stack and Queue | Upcoming |
+| Recursion | Upcoming |
+| Trees | Upcoming |
+| Graphs | Upcoming |
+
+## 💡 Problem-Solving Approach
+
+For each problem, I focus on:
+
+1. Understanding the problem statement.
+2. Identifying the appropriate DSA concept or pattern.
+3. Developing a logical approach.
+4. Implementing the solution using Java.
+5. Analyzing time and space complexity.
+6. Testing the solution with different test cases.
+
+## 📈 My DSA Goal
+
+- Solve 300–350 DSA problems.
+- Strengthen problem-solving and logical thinking.
+- Improve coding efficiency.
+- Prepare for technical coding interviews.
+
+## 🔗 Coding Profiles
+
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/)
+- **GitHub:** [My GitHub Profile](https://github.com/toshniwalrajat)
+
+## 🤝 Connect With Me
+
+**Rajat Toshniwal**
+
+GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
+
+---
+
+⭐ If you find this repository helpful, feel free to explore the solutions and share your suggestions.
+
+**Happy Coding! 💻**
