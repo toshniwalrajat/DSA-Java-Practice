@@ -108,6 +108,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Hash Table
@@ -123,6 +124,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Linked List
 |  |
@@ -160,4 +162,16 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
