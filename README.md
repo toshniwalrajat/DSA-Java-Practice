@@ -109,12 +109,14 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 ## String
 |  |
@@ -125,6 +127,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Linked List
 |  |
@@ -141,10 +144,12 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Divide and Conquer
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -153,6 +158,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -161,6 +167,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Counting Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
@@ -174,4 +181,8 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
