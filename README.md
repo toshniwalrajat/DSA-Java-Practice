@@ -107,6 +107,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Array
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
 | [0238-product-of-array-except-self](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0238-product-of-array-except-self) |
@@ -117,6 +118,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
@@ -191,6 +193,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0036-valid-sudoku) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 ## Prefix Sum
 |  |
