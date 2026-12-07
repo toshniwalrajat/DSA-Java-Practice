@@ -115,6 +115,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0238-product-of-array-except-self](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Hash Table
@@ -125,6 +126,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 ## String
 |  |
@@ -206,6 +208,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
 ## Union-Find
 |  |
 | ------- |
