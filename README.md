@@ -108,6 +108,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0036-valid-sudoku) |
+| [0041-first-missing-positive](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
@@ -122,6 +123,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0036-valid-sudoku) |
+| [0041-first-missing-positive](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0229-majority-element-ii) |
