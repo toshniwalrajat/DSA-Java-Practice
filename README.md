@@ -145,6 +145,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 ## Design
 |  |
@@ -219,4 +220,8 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0229-majority-element-ii) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
