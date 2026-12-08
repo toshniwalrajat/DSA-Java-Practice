@@ -145,6 +145,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 ## Design
@@ -223,5 +224,6 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
