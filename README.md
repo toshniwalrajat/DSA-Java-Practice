@@ -111,6 +111,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0041-first-missing-positive](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0238-product-of-array-except-self) |
@@ -235,4 +236,12 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0143-reorder-list) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
