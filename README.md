@@ -128,6 +128,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0041-first-missing-positive](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0146-lru-cache) |
 | [0229-majority-element-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
@@ -150,11 +151,13 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0019-remove-nth-node-from-end-of-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0146-lru-cache) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 ## Hash Function
@@ -252,4 +255,8 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | ------- |
 | [0051-n-queens](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0052-n-queens-ii) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
