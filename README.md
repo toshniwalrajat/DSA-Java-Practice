@@ -241,6 +241,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
@@ -250,4 +251,5 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
