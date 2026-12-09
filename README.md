@@ -259,4 +259,16 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0146-lru-cache) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
