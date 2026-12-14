@@ -111,6 +111,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0041-first-missing-positive](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0051-n-queens) |
+| [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
@@ -216,6 +217,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0036-valid-sudoku) |
+| [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 ## Prefix Sum
 |  |
@@ -269,6 +271,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0198-house-robber) |
 ## Memoization
