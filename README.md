@@ -124,6 +124,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
+| [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -278,6 +279,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0198-house-robber) |
+| [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
 ## Memoization
 |  |
@@ -291,4 +293,12 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
