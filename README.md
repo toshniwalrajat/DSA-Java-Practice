@@ -140,6 +140,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
+| [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -277,6 +278,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0198-house-robber) |
+| [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
 ## Memoization
 |  |
 | ------- |
@@ -285,4 +287,8 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0062-unique-paths) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
