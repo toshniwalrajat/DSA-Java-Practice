@@ -111,6 +111,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0041-first-missing-positive](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
@@ -173,6 +174,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
@@ -275,6 +277,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
