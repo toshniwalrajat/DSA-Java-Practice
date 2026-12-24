@@ -126,6 +126,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
 | [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
+| [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 ## Hash Table
 |  |
@@ -177,6 +178,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0053-maximum-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
+| [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -283,6 +285,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0198-house-robber) |
+| [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
 ## Memoization
@@ -309,4 +312,12 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
