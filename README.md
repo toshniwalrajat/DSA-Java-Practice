@@ -123,6 +123,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0347-top-k-frequent-elements](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0705-design-hashset) |
+| [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 ## Hash Table
@@ -301,4 +302,8 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
+## Greedy
+|  |
+| ------- |
+| [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
