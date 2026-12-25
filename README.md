@@ -127,6 +127,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+| [0978-longest-turbulent-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0978-longest-turbulent-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 ## Hash Table
 |  |
@@ -286,6 +287,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0070-climbing-stairs](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0198-house-robber) |
 | [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+| [0978-longest-turbulent-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0978-longest-turbulent-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
 ## Memoization
@@ -320,4 +322,8 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+## Sliding Window
+|  |
+| ------- |
+| [0978-longest-turbulent-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0978-longest-turbulent-subarray) |
 <!---LeetCode Topics End-->
