@@ -112,6 +112,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0075-sort-colors) |
@@ -281,6 +282,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
@@ -313,6 +315,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0055-jump-game) |
 | [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
 ## Queue
 |  |
