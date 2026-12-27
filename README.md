@@ -148,6 +148,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | ------- |
 | [0049-group-anagrams](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0049-group-anagrams) |
 | [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
+| [1871-jump-game-vii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1871-jump-game-vii) |
 ## Sorting
 |  |
 | ------- |
@@ -237,6 +238,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0238-product-of-array-except-self](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [1871-jump-game-vii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1871-jump-game-vii) |
 ## Union-Find
 |  |
 | ------- |
@@ -294,6 +296,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0978-longest-turbulent-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0978-longest-turbulent-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1143-longest-common-subsequence) |
+| [1871-jump-game-vii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1871-jump-game-vii) |
 ## Memoization
 |  |
 | ------- |
@@ -332,4 +335,5 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0978-longest-turbulent-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0978-longest-turbulent-subarray) |
+| [1871-jump-game-vii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1871-jump-game-vii) |
 <!---LeetCode Topics End-->
