@@ -122,6 +122,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0134-gas-station) |
 | [0198-house-robber](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
@@ -235,6 +236,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0063-unique-paths-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 ## Prefix Sum
 |  |
@@ -247,6 +249,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -346,4 +349,9 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 |  |
 | ------- |
 | [0079-word-search](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
