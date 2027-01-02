@@ -134,6 +134,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0860-lemonade-change](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+| [0934-shortest-bridge](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0934-shortest-bridge) |
 | [0978-longest-turbulent-subarray](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0978-longest-turbulent-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/1049-last-stone-weight-ii) |
 ## Hash Table
@@ -242,6 +243,7 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 | [0304-range-sum-query-2d-immutable](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0304-range-sum-query-2d-immutable) |
 | [0695-max-area-of-island](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0695-max-area-of-island) |
+| [0934-shortest-bridge](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0934-shortest-bridge) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -358,10 +360,12 @@ GitHub: [@toshniwalrajat](https://github.com/toshniwalrajat)
 | [0130-surrounded-regions](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0695-max-area-of-island) |
+| [0934-shortest-bridge](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0934-shortest-bridge) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0695-max-area-of-island) |
+| [0934-shortest-bridge](https://github.com/toshniwalrajat/DSA-Java-Practice/tree/master/0934-shortest-bridge) |
 <!---LeetCode Topics End-->
